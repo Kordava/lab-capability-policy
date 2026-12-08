@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lab-capability-policy"
+description = "Lab Capability Policy"
+version = "0.1.0"
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+
+[project.scripts]
+lab-capability-policy = "lab_capability_policy:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+py-modules = ["lab_capability_policy"]

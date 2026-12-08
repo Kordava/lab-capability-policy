@@ -1,0 +1,10 @@
+{
+  "allowed": [
+    "print",
+    "screen"
+  ],
+  "excluded": {
+    "clipboard": "role",
+    "file": "equipment"
+  }
+}

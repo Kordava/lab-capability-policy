@@ -1,0 +1,13 @@
+{
+  "role": [
+    "screen",
+    "print",
+    "screen",
+    "file"
+  ],
+  "equipment": [
+    "screen",
+    "clipboard",
+    "print"
+  ]
+}
